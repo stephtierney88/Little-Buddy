@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' file:; script-src 'unsafe-inline'">
+<title>Little Buddy · Start here</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#76f9d7;--paper:#f4f8ff;--soft:#bed2e7;--line:#25425e;--gold:#ffdc86}
+body{margin:0;color:var(--paper);font:16px/1.55 "Segoe UI",system-ui,sans-serif;background:radial-gradient(ellipse at 10% 0,#123949 0,transparent 47%),#061325}
+main{max-width:1140px;margin:auto;padding:38px clamp(20px,5vw,64px)}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{font:600 13px Consolas,monospace;letter-spacing:.15em;color:var(--mint)}
+header span:last-child{color:var(--soft)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(45px,6vw,72px);letter-spacing:-.05em;line-height:1.06;margin-bottom:20px}
+h2{font-size:25px;letter-spacing:-.02em}p{color:var(--soft);max-width:64ch}strong{color:var(--paper)}
+.hero{display:grid;grid-template-columns:4fr 5fr;gap:38px;align-items:center;margin:50px 0}
+picture,img{display:block;width:100%;height:auto}img{border-radius:16px;border:1px solid var(--line)}
+a{color:var(--mint);text-underline-offset:4px}
+.link,button{background:var(--mint);border:0;border-radius:9px;color:#05212c;font:650 15px "Segoe UI",sans-serif;display:inline-block;text-decoration:none;padding:13px 19px;cursor:pointer}
+.link{margin-top:24px}.link:hover,button:hover{background:#a4ffea}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+small{display:block;color:var(--soft);margin-top:8px}
+ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:22px;list-style:none;margin:25px 0 42px;counter-reset:stage}
+li{padding-top:15px;border-top:1px solid var(--line);counter-increment:stage}
+li:before{content:"0" counter(stage);font:600 15px Consolas,monospace;color:var(--gold)}
+h3{font-size:19px;margin:7px 0}code{font:550 15px/1.5 Consolas,monospace;color:var(--paper)}
+.assist{background:#102541;border:1px solid var(--line);border-radius:16px;padding:24px}
+.assist p{margin-top:6px}
+textarea{font:15px/1.55 Consolas,monospace;color:var(--paper);background:#071729;border:1px solid #36536a;border-radius:9px;display:block;padding:15px;width:100%;min-height:108px;margin-top:16px;resize:vertical}
+footer{font-size:14px;border-top:1px solid var(--line);padding-top:22px;margin-top:36px}
+.stop{margin-top:24px}
+@media(max-width:800px){.hero,ol{grid-template-columns:1fr}.hero{margin:34px 0}textarea{min-height:170px}.assist{padding:16px}}
+</style>
+<main>
+<header><span>✦ &nbsp;CINDER &nbsp;/&nbsp; WINDOWS</span><span>PREVIEW 448</span></header>
+<section class="hero">
+<div><h1>Little Buddy</h1>
+<p>Meet Cinder, an owl that flies across your screen, points things out and draws moving diagrams. You can take the controls or share them with an AI.</p>
+<a class="link" href="buddy/assets/little_buddy/Riverlight.html">Open Riverlight &nbsp;↗</a>
+<small>Local browser lesson · No install or sign-in</small></div>
+<picture><source media="(prefers-reduced-motion:reduce)" srcset="buddy/assets/little_buddy/flow-demo.png"><img src="buddy/assets/little_buddy/flow-demo.gif" width="848" height="477" alt="Cinder shows a stream, particles and a traveling wave"></picture>
+</section>
+<h2>Put Cinder on your desktop</h2>
+<ol>
+<li><h3>Check Python</h3><p>Use <a href="https://www.python.org/downloads/windows/">Python 3.12 or 3.11</a> for Windows with Tk and pip. Extract the entire ZIP to a new folder.</p></li>
+<li><h3>Run Setup.cmd</h3><p>In that folder, double-click <code>Setup.cmd</code>. It installs the 2D packages in a local environment and checks an offline frame.</p></li>
+<li><h3>Open Cinder.cmd</h3><p>Choose <strong>Show → Route → Stream</strong>. Drag a point on the small map, then choose <strong>Start flow</strong>. Try reversing it.</p></li>
+</ol>
+<section class="assist">
+<div class="row"><h2>Try it with Codex</h2><button id="copy" type="button">Copy prompt</button></div>
+<p>Open this extracted folder in Codex and paste the prompt below. Other assistants can follow the same guide.</p>
+<textarea aria-label="Starter prompt" readonly id="prompt">Read AGENTS.md and help me run Little Buddy on Windows. Check the offline 2D example first. Tell me when to choose Show. Demonstrate a stream, particles and a wave, reverse just the stream, then stop. Use the local controller and keep the same IDs for retries.</textarea>
+<small role="status" id="result">No API key or Aurora installation needed.</small>
+</section>
+<p class="stop"><strong>Hide</strong> clears the projection. <strong>Esc</strong> in the controller or <strong>Exit</strong> ends the session. Normal clicks pass through the artwork. Only solid handles catch clicks when you enable Grab on screen.</p>
+<footer><a href="buddy/assets/little_buddy/field-guide.html">Field guide</a><a href="https://github.com/stephtierney88/Little-Buddy">Project &amp; help</a><span>Optional support &nbsp; <a href="https://venmo.com/u/SteveTmeow">Venmo</a> &nbsp; <a href="https://cash.app/$SteveJT88">Cash App</a></span></footer>
+</main>
+<script>
+const copy=document.getElementById('copy'), draft=document.getElementById('prompt'), result=document.getElementById('result');
+function sizePrompt(){
+ draft.style.height="auto";
+ draft.style.height=(draft.scrollHeight+2)+"px";
+}
+sizePrompt();
+window.addEventListener('resize',sizePrompt);
+copy.onclick=async()=>{draft.select();try{await navigator.clipboard.writeText(draft.value);result.textContent='Copied. Paste it into your assistant.'}catch{draft.focus();draft.select();result.textContent='Press Ctrl+C to copy the selected prompt.'}};
+</script>
+</html>

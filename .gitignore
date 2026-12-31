@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.pid
+screenshots/
+captures/
+output/
+support-state.json
+.DS_Store
+Thumbs.db

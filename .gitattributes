@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd -text
+*.gif -text
+*.wav -text
+*.png -text
+*.ico -text
