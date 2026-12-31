@@ -36,7 +36,7 @@ Two local cards and a guided Live Ink strip open for up to 90 seconds. The strip
 
 The lesson alone sends preset frames after verification. Normal Live Ink keeps selection, draft and Send separate. A pass checks the Windows hit target beneath painted ink, rejects a stale tag, ignores retries and keeps all three decision IDs reserved through Hide. The report contains stages, counts and time. It cannot judge readability. There is no desktop capture, automated input, recorder or provider call.
 
-[Lesson source](../../aurora_buddy_window_lesson.py) · [Offline cases](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tests/test_buddy_live_ink_lesson.py)
+[Lesson source](../../aurora_buddy_window_lesson.py) · [Offline cases](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tests/test_buddy_live_ink_lesson.py)
 
 ## Practice moving and switching
 
@@ -85,4 +85,4 @@ Support depends on the application's accessibility provider. Broad panes, passwo
 
 The tracker requests geometry and identity without reading target text, titles, images or keystrokes. It does not click, block input, scroll or invoke a component. Only local controls can start a pick. Live Ink stays click-through. A blank document can be a convenient visual background, but it can still receive clicks and edits. Use inert content and a clean display for demonstrations.
 
-[Object tests](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tests/test_buddy_live_ink_objects.py) · [Window tests](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tests/test_buddy_live_ink_window.py) · [Runtime owners](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/runtime/workflow-map.md#window-tracking) · [Controller](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/ui/workflow-map.md#window-picker)
+[Object tests](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tests/test_buddy_live_ink_objects.py) · [Window tests](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tests/test_buddy_live_ink_window.py) · [Runtime owners](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/runtime/workflow-map.md#window-tracking) · [Controller](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/ui/workflow-map.md#window-picker)

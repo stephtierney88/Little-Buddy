@@ -2,7 +2,7 @@
 
 Cinder is an owl that can point, fly, draw and explain things over your desktop. Drive the controls yourself, or let Codex or another assistant send commands. The 2D tools work offline without an Aurora installation, sign-in or API key.
 
-[**Download Little Buddy**](https://github.com/stephtierney88/Little-Buddy/releases/download/preview-2026.12.30-r448/Little-Buddy-448.zip) · [Give Codex the controls](#try-it-with-codex) · [Command guide](buddy/for_skydiver.md)
+[**Download Little Buddy**](https://github.com/stephtierney88/Little-Buddy/releases/download/preview-2026.12.30-r450/Little-Buddy-450.zip) · [Give Codex the controls](#try-it-with-codex) · [Command guide](buddy/for_skydiver.md)
 
 ![Animated example of moving arrows, gold particles and a traveling wave along three paths](buddy/assets/little_buddy/flow-demo.gif)
 
@@ -38,6 +38,14 @@ Open this extracted folder in Codex. Paste the following.
 
 Any assistant that can keep a child process's standard input and output attached can use [the same instructions](AGENTS.md). Otherwise, have it give you one command at a time and paste each into Cinder. An uncertain retry should keep its original ID. For an intentional repeat choose **Fresh ID**, then **Send**. The controller has no built-in conversation model or automatic desktop vision.
 
+## Make one rotor drive another
+
+With the [optional 3D renderer](buddy/README_LITTLE_BUDDY.md), open **Scenes → Examples → Rotor links**. Choose **Show → Play**. Watch the pink dot reverse. When the scene ends, use **Links → Draft restore → Send** to give the mint rotor its original speed.
+
+![A gold rotor driving a faster mint rotor on a different axis](buddy/assets/little_buddy/links-demo.gif)
+
+[Connect parts and flight instruments](buddy/docs/notes/aurora_buddy_property_links.md) · [Shape timing, springs and wobble](buddy/docs/notes/aurora_buddy_motion.md)
+
 ## More to explore
 
 - [Flow commands, options and timing](buddy/docs/notes/aurora_buddy_flow.md)
@@ -50,4 +58,4 @@ Any assistant that can keep a child process's standard input and output attached
 
 If you enjoy Little Buddy, you can support its creator on [Venmo](https://venmo.com/u/SteveTmeow) or [Cash App](https://cash.app/$SteveJT88). This is entirely optional. The same links are tucked under **Guide → Support** and **Say & tune → Support**.
 
-Windows preview 448 · [Source and third-party notices](NOTICES.md) · [Release](https://github.com/stephtierney88/Little-Buddy/releases/tag/preview-2026.12.30-r448)
+Windows preview 450 · [Source and third-party notices](NOTICES.md) · [Release](https://github.com/stephtierney88/Little-Buddy/releases/tag/preview-2026.12.30-r450)

@@ -1,6 +1,6 @@
 # Cinder speed dial
 
-[Live Ink](aurora_buddy_live_ink.md) · [3D parts](aurora_buddy_part_motion.md) · [Commands for an assistant](../../for_skydiver.md#temporary-speed-dial) · [Tests](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tests/test_buddy_live_ink_dial.py)
+[Live Ink](aurora_buddy_live_ink.md) · [3D parts](aurora_buddy_part_motion.md) · [Commands for an assistant](../../for_skydiver.md#temporary-speed-dial) · [Tests](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tests/test_buddy_live_ink_dial.py)
 
 For two connected speeds, see [Gears](aurora_buddy_gears.md). All three dials share the same slider, command IDs and release checks. A held button cannot apply an action from a newer revision.
 

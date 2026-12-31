@@ -1,19 +1,19 @@
 # Live Ink · Cinder on a transparent desktop
 
-[Start](../../README_LITTLE_BUDDY.md) [Field guide](../../for_skydiver.md) [Owners](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/runtime/workflow-map.md#live-ink) [Bar](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/ui/workflow-map.md#live-ink-bar) [Tests](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tests/test_buddy_live_ink.py) 433 (development reference omitted from this snapshot) [Queue](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/docs/notes/aurora_runtime_roadmap.md#current-queue).
+[Start](../../README_LITTLE_BUDDY.md) [Guide](../../for_skydiver.md) [Map](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/runtime/workflow-map.md#live-ink) [Bar](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/ui/workflow-map.md#live-ink-bar) [Tests](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tests/test_buddy_live_ink.py) 433 (development reference omitted from this snapshot) [Queue](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/docs/notes/aurora_runtime_roadmap.md#current-queue).
 
 ## Quick start
 
-[Cinder](../../launch_cinder.cmd) or `launch_little_buddy.cmd --live-ink` (Windows).
-Close other controllers first. Cinder takes the Buddy and visual leases.
-**Show** starts 180 seconds on the primary display.
-Use `--seconds 300` for five minutes or choose 15–1,800 seconds. From a fresh
+[Cinder](../../launch_cinder.cmd) or `launch_little_buddy.cmd --live-ink` · Windows. [Typed links](aurora_buddy_property_links.md).
+Close other controllers. Cinder owns both leases.
+**Show** starts 180 s on the primary display.
+Pick 15–1,800 s, e.g. `--seconds 300`. From a fresh
 local bar, **2D demo** runs [20 seconds](../../assets/little_buddy/first-flight.jsonl)
 with 22 seconds left. **3D demo** plays the [30s turbine](../../assets/little_buddy/riverlight.jsonl)
 with 45 seconds left and the optional renderer. Manual entry interrupts. Both
 end hidden. No provider, recording, desktop capture, sound or input injection.
 
-**Guide** has 13 topics, editable examples, `for_skydiver.md` and
+**Guide** has examples, `for_skydiver.md` and
 **Copy brief**. Only Copy brief replaces clipboard text. A row fills the
 entry. Check its ID, then press Enter once. **Guide → Cues** combines flight,
 gaze, a drawing and timed text. Use **Draft cue** in Marks or Parts.
@@ -21,7 +21,7 @@ gaze, a drawing and timed text. Use **Draft cue** in Marks or Parts.
 **Scenes** saves [marks and lessons](aurora_buddy_reusable_scenes.md). Review, Show, then Play.
 **Add layers** keeps older marks. Give live helpers the goal, time limit and context.
 Never assume shared history, files or guide access.
-[Drag to window](aurora_buddy_window_tracking.md). [Spin](aurora_buddy_rotation_lab.md) [Dials](aurora_buddy_speed_dial.md) [Gears](aurora_buddy_gears.md) [Teach](aurora_buddy_gestures.md) [Route](aurora_buddy_routes.md) [Flow](aurora_buddy_flow.md).
+[Windows](aurora_buddy_window_tracking.md). [Spin](aurora_buddy_rotation_lab.md) [Dials](aurora_buddy_speed_dial.md) [Gears](aurora_buddy_gears.md) [Teach](aurora_buddy_gestures.md) [Route](aurora_buddy_routes.md) [Flow](aurora_buddy_flow.md) [Motion](aurora_buddy_motion.md).
 See [Skydive settings and steering](https://learn.chatgpt.com/docs/features/skydive)
 and [OpenAI's Windows guide](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows).
 
@@ -134,8 +134,8 @@ launch_little_buddy.cmd --live-ink --ink-mesh parts.json
 Use one still PNG up to 8 MiB, 4,194,304 pixels and 4,096 pixels on either
 side. Keep alpha for cutouts. The built-in orrery is a 24-frame Blender atlas
 with a precomputed AGB Scene Look treatment. Its
-[builder](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tools/render_buddy_orrery.py) and
-[optional AGB grading tool](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tools/grade_buddy_atlas.py) are offline asset
+[builder](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tools/render_buddy_orrery.py) and
+[optional AGB grading tool](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tools/grade_buddy_atlas.py) are offline asset
 preparation. No running AGB editor or Portal connection is involved.
 
 To import a trusted Blender scene, group related geometry under clearly named
@@ -152,7 +152,7 @@ and converts coordinates. It omits scripts, textures, rig animations and externa
 links. The [reader](../../aurora_buddy_water.py) checks identifiers, fields,
 finite bounds and indices. Limit the file to 8 MiB, 80,000 triangles, 32 named
 layers and 192 material batches. Blender export accepts at most 128 objects.
-For a new scene see the [turbine builder](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tools/build_buddy_turbine.py).
+For a new scene see the [turbine builder](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tools/build_buddy_turbine.py).
 The runtime reuses [Three.js](https://threejs.org/docs/pages/InstancedMesh.html)
 r186 from the local AGB vendor package with [its MIT notice](../../assets/little_buddy/three-LICENSE.txt).
 

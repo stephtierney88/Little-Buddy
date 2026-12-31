@@ -86,8 +86,8 @@ is a duplicate even if the drawing has since changed. Reuse of that ID with
 different material conflicts. Inspect the current state after an uncertain
 delivery. Never invent a newer reference to bypass a refusal.
 
-The [runtime contract](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/runtime/workflow-map.md#individual-mark-ownership)
-and [bar workflow](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/ui/workflow-map.md#live-ink-bar)
+The [runtime contract](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/runtime/workflow-map.md#individual-mark-ownership)
+and [bar workflow](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/ui/workflow-map.md#live-ink-bar)
 trace this to one receipt authority. An interrupted delivery disarms the
 projection. Only the operator can rearm it. A lost selection never falls
 through to a different drawing or another application's annotations.

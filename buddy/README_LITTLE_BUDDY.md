@@ -1,6 +1,6 @@
 # Little Buddy for Windows
 
-[**Little Buddy repository**](https://github.com/stephtierney88/Little-Buddy) · [Windows starter ZIP](https://github.com/stephtierney88/Little-Buddy/releases/download/preview-2026.12.30-r448/Little-Buddy-448.zip) · [Small engine ZIP](https://github.com/stephtierney88/Aurora-11-04-2026/releases/download/preview-2026.12.30-r448/Little-Buddy-Windows-448.zip) · [Full Aurora release](https://github.com/stephtierney88/Aurora-11-04-2026/releases/tag/preview-2026.12.30-r448) · [Ask Codex](#ask-your-assistant-to-set-it-up)
+[**Little Buddy repository**](https://github.com/stephtierney88/Little-Buddy) · [Windows starter ZIP](https://github.com/stephtierney88/Little-Buddy/releases/download/preview-2026.12.30-r450/Little-Buddy-450.zip) · [Small engine ZIP](https://github.com/stephtierney88/Aurora-11-04-2026/releases/download/preview-2026.12.30-r450/Little-Buddy-Windows-450.zip) · [Full Aurora release](https://github.com/stephtierney88/Aurora-11-04-2026/releases/tag/preview-2026.12.30-r450) · [Ask Codex](#ask-your-assistant-to-set-it-up)
 
 Little Buddy (LB) comes with Aurora and can also run on its own. **Cinder** is the owl. **Live Ink** is the command bar for drawing over other windows and moving 3D objects. The regular Buddy controller is where you pick a character, practice cues or listen for offers from Aurora.
 
@@ -106,6 +106,20 @@ On a Windows checkout with **Teach** beside **Scenes**, choose **Teach → Examp
 
 On an updated Windows checkout, choose **Show → Route** beside **Teach**. Drag the amber number on the small map. The dotted desktop preview changes with it. **Bézier** adds two handles per leg. To drag the handles directly over your desktop, tick **Grab on screen**. Grab only the solid shapes. Untick the box or choose **Virtual cursor** for click-through. **Fly once** commits the trip. **Stop flight** works in Compact. Try switching **Smooth** to **Straight** or change **Time ms** to 5000. The [Route guide](docs/notes/aurora_buddy_routes.md) includes keyboard controls, the difference between `path` and `route`, and a [headless rehearsal](assets/little_buddy/route-lab.jsonl). This uses only the small 2D install.
 
+### Mix a flight
+
+In **Route → Motion**, choose **Float → See layers → Play**. You can leave the desktop off. Untick row 2 under **Use** to see just the slow sway. Tick it to bring back the faster tremor. **Gravel** puts bumps on a road. Drag A to change the speed and choose **By distance** to see where each bump lives. **Path** shows Cinder. When ready, **Show → Fly once** uses the active rows.
+
+The [Motion guide](docs/notes/aurora_buddy_motion.md) covers a [sample flight](assets/little_buddy/motion-lab.jsonl), custom timing and springs. For the eyes, use `look_at rotor.blade` with a visible blade or **Marks → Target → Add target** for each member and **Watch set** to watch their center. See [gaze examples](docs/notes/aurora_buddy_attachments.md#watch-a-set). Ask an attached assistant to check `entry.motion` before using new commands.
+
+### Connect two rotors
+
+With the optional 3D renderer, choose **Scenes → Examples → Rotor links → Show → Play**. Keep the bar below the model. Follow the pink dot from 7½ to 16½ seconds to see the gold rotor reverse. The other rotor turns on a different axis at −7/3 of its speed.
+
+After the 20-second scene, choose **Links** beside **Compact**, then **Draft restore** on the right. Check the command and press **Send** beside the entry. The mint rotor returns to +18°/s. **Draft unlink** would stop it in place. See [typed links and flight instruments](docs/notes/aurora_buddy_property_links.md).
+
+![Two rotors changing direction, with signed speeds](assets/little_buddy/links-demo.gif)
+
 ### Animate the path
 
 Choose **Show → Route → Stream**. Drag a numbered point, set a speed and choose **Start flow**. Try **Reverse** and **Edit**. **Particles** carries material along a path. **Wave** shows a crest passing markers that move across the path. See the [command examples](docs/notes/aurora_buddy_flow.md) or paste `flow wave 16 42 83 42 amp=28 wavelength=135 speed=120 @sky` with **Auto ID** checked.
@@ -161,7 +175,7 @@ This path uses **0–1000** visual coordinates. Start on the practice surface. T
 
 ## Connect Aurora
 
-1. Follow the [full Windows setup](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/README_FOR_HUMANS.md). Aurora needs `requirements-preview.txt` in the same environment. Start the runtime with inference paused.
+1. Follow the [full Windows setup](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/README_FOR_HUMANS.md). Aurora needs `requirements-preview.txt` in the same environment. Start the runtime with inference paused.
 2. Choose **one** route for the Chat. For **subscription**, use the OpenAI sign-in flow yourself and check the effective subscription route and available model. For **API**, use your own configured key outside the source tree and select API explicitly. Do not paste credentials into a prompt or the Buddy bar. Stop if the route shown is unexpected.
 3. Open **Control Panel → Panel options → Little Buddy** or use `launch_little_buddy.cmd` from the same installation. Choose **Listen to Aurora** for new speech. In **Markup → Character & AI**, enable **Allow temporary AI cues** if you want visual offers. Sound and desktop projection are separate choices.
 4. Try one local offer at a time in **Aurora's command console**.
@@ -193,4 +207,4 @@ The wider Portal and AGB asset libraries, private chats, personal screenshots an
 - **3D fails** — open Riverlight first to check WebGL2. Check installed Chrome and the optional packages. Keep using the 2D tools while sorting out 3D.
 - **The timer expired** — reopen a session and review any uncertain actions before sending more. Neither a local timer nor closing a layer can stop another service.
 
-[Main guide](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/README.md) · [Upgrade](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/UPGRADING.md) · [Operator guide](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/README_FOR_AI.md)
+[Main guide](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/README.md) · [Upgrade](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/UPGRADING.md) · [Operator guide](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/README_FOR_AI.md)

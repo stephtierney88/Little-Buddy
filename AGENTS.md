@@ -2,6 +2,8 @@
 
 This repository is the independent Windows companion. The shared engine is in `buddy/`. Start in this folder. Read only the task-relevant sections of [the full guide](buddy/README_LITTLE_BUDDY.md) and [the command reference](buddy/for_skydiver.md). This application needs no model key or Aurora login. It accepts short display instructions.
 
+Look for `entry.property_links` before using [typed links](buddy/docs/notes/aurora_buddy_property_links.md). Recheck live part and link IDs after loading a scene. `unlink ID restore` resumes the previous motor.
+
 ## Check setup
 
 - From the extracted root, run `.\Setup.cmd --no-pause` for the ordinary Windows install. It creates `buddy\.venv`, installs three dependencies and checks a transparent frame. With an existing suitable Python, run `python -B examples/check.py` instead. The test opens no desktop window. Expect three accepted effects and one ignored duplicate.

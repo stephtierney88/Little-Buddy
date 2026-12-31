@@ -46,4 +46,4 @@ The renderer reports the named marker in world space before projecting it throug
 
 The three orthographic plots use a shared scale. The pink dot is the latest observed position. Only measured frames are retained, for 1–20 seconds of model time, capped at 512 points. Missing frames can break a stroke. A single headless still has just one sample. Watch the running scene to see a path accumulate. A captured scene preserves the pose, rates, plane and sample duration. Each replay starts with an empty observation history.
 
-[Motion and projection checks](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tests/test_buddy_live_ink_rotations.py) · [Runtime owners](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/runtime/workflow-map.md#orbit-lab)
+[Motion and projection checks](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tests/test_buddy_live_ink_rotations.py) · [Runtime owners](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/runtime/workflow-map.md#orbit-lab)

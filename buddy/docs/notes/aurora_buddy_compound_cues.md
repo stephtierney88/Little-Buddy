@@ -1,6 +1,6 @@
 # Fly, point and explain in one Live Ink cue
 
-[Windows bar](aurora_buddy_live_ink.md) · [Operator guide](../../for_skydiver.md#fly-point-and-explain-on-windows-439) · [Runtime map](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/runtime/workflow-map.md#compound-cues) · [UI map](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/ui/workflow-map.md#compound-cue-controls) · Offline review (development reference omitted from this snapshot)
+[Windows bar](aurora_buddy_live_ink.md) · [Operator guide](../../for_skydiver.md#fly-point-and-explain-on-windows-439) · [Runtime map](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/runtime/workflow-map.md#compound-cues) · [UI map](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/ui/workflow-map.md#compound-cue-controls) · Offline review (development reference omitted from this snapshot)
 
 ## Try it
 

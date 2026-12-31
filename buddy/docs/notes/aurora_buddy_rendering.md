@@ -1,6 +1,6 @@
 # Cinder Live Ink on Windows · Rendering
 
-[Live Ink](aurora_buddy_live_ink.md) · [Runtime ownership](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/runtime/workflow-map.md#live-ink-rendering) · [Bar](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/ui/workflow-map.md#frame-refresh) · 438 measurements (development reference omitted from this snapshot) · [Queue](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/docs/notes/aurora_runtime_roadmap.md#current-queue)
+[Live Ink](aurora_buddy_live_ink.md) · [Runtime ownership](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/runtime/workflow-map.md#live-ink-rendering) · [Bar](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/ui/workflow-map.md#frame-refresh) · 438 measurements (development reference omitted from this snapshot) · [Queue](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/docs/notes/aurora_runtime_roadmap.md#current-queue)
 
 ## Pick the right control
 
@@ -32,7 +32,7 @@ qualification.
   ID is refused. Clear, Hide and Off cancel the pending callback.
 - With reuse enabled, a local mark can bring the existing timer forward once.
   While a new warm view is pending, the controller can check again after 7 ms
-  for up to 96 ms. The normal active target stays 24 ms. These local shortcuts
+  for up to 96 ms. The usual active target is 24 ms. These local shortcuts
   do not accelerate attached input or change the worker's 33 ms frame budget.
 - The 3D worker holds one pending request and one result. It drops obsolete
   work on a scene change, mode change, viewport change, Clear or Off.
@@ -43,6 +43,12 @@ qualification.
   A slow composition gets a final freshness check. If the model sample is
   stale, its labels and gaze lose that projection. Stop and expiry still take
   precedence over upload. Do not resend a cue just because the model is warming.
+
+## Linked rotors
+
+Local, moving [linked parts](aurora_buddy_property_links.md) with a ready worker and **Reuse still frames** can check for a new frame every 16 ms. This leaves two chances per 33 ms worker interval. Heavy draws, Steady, paused or idle models and attached input keep their existing timing. Results depend on the machine.
+
+A speed change can arrive before its new WebGL frame. During that gap the painter can keep just the last visible color tile for at most 160 ms from its sample. The previous and new models must match that exact rate change in the same session. This also covers starting a linked flight and landing normally. No old projection can place a label, trail, pointer or gaze. All other ink is recomputed. A camera edit, replacement, Clear, Hide, cancellation or lost display invalidates the handoff. Turn off frame reuse to compare without it. A cold renderer may take time to deliver the first frame.
 
 ## Repeat the offline comparison
 
@@ -57,7 +63,7 @@ python tests/offline_live_ink_performance.py
 python tests/offline_live_ink_performance.py --models --width 1920
 ```
 
-The [probe](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/tests/offline_live_ink_performance.py) checks identical RGBA
+The [probe](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/tests/offline_live_ink_performance.py) checks identical RGBA
 output at 26 simulated times per case, including two warm-up paints. It reports
 24 timed compositions and counts reused frames. Model generation and preparation
 are timed separately. The comparison is within the installed version. It excludes
@@ -73,6 +79,6 @@ The generator infers side effects from words and partial words. In the 438
 symbol page, `scale_model` has `model_api` and `gameplay_input` hints. The first
 matches its name. The second matches the letters `gb` in the argument of
 `image.convert("RGBa").resize`. Check the [actual helper](../../aurora_buddy_water.py)
-and [rendering owner](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r448/aurora_reference_maps/runtime/workflow-map.md#live-ink-rendering).
+and [rendering owner](https://github.com/stephtierney88/Aurora-11-04-2026/blob/preview-2026.12.30-r450/aurora_reference_maps/runtime/workflow-map.md#live-ink-rendering).
 It only touches images in memory. A future inference review should compare
 both false matches and missed real calls before changing the shared rules.
